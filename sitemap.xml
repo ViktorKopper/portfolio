@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://example.com/</loc></url>
+  <url><loc>https://example.com/resume.html</loc></url>
+  <url><loc>https://example.com/case-studies/government-infrastructure-modernization.html</loc></url>
+  <url><loc>https://example.com/case-studies/active-directory-file-server.html</loc></url>
+  <url><loc>https://example.com/case-studies/monitoring-security-visibility.html</loc></url>
+  <url><loc>https://example.com/case-studies/devops-internal-platform-tooling.html</loc></url>
+  <url><loc>https://example.com/case-studies/network-segmentation-security-policy.html</loc></url>
+  <url><loc>https://example.com/case-studies/home-lab-continuous-learning.html</loc></url>
+  <url><loc>https://example.com/notes/file-server-permissions.html</loc></url>
+  <url><loc>https://example.com/notes/vlan-segmentation.html</loc></url>
+  <url><loc>https://example.com/notes/monitoring-that-helps.html</loc></url>
+  <url><loc>https://example.com/notes/linux-hardening-baseline.html</loc></url>
+  <url><loc>https://example.com/notes/reverse-proxy-patterns.html</loc></url>
+  <url><loc>https://example.com/notes/documentation-is-infrastructure.html</loc></url>
+</urlset>

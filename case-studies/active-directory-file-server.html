@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html class="terminal-ui" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Designed and improved structured access management for file services using groups, OU design, GPOs, NTFS permissions, and least privilege." name="description"/>
+<meta content="Viktor Kopper" name="author"/>
+<meta content="index, follow" name="robots"/>
+<meta content="#050807" name="theme-color"/>
+<link href="https://example.com/" rel="canonical"/>
+<link href="../assets/favicon.svg" rel="icon" type="image/svg+xml"/>
+<meta content="Secure Active Directory &amp; File Server Architecture | Viktor Kopper" property="og:title"/>
+<meta content="Designed and improved structured access management for file services using groups, OU design, GPOs, NTFS permissions, and least privilege." property="og:description"/>
+<meta content="website" property="og:type"/>
+<meta content="https://example.com/" property="og:url"/>
+<meta content="https://example.com/assets/og-image.png" property="og:image"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Secure Active Directory &amp; File Server Architecture | Viktor Kopper" name="twitter:title"/>
+<meta content="Designed and improved structured access management for file services using groups, OU design, GPOs, NTFS permissions, and least privilege." name="twitter:description"/>
+<meta content="https://example.com/assets/og-image.png" name="twitter:image"/>
+<title>Secure Active Directory &amp; File Server Architecture | Viktor Kopper</title>
+<link href="../styles.css" rel="stylesheet"/>
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Viktor Kopper",
+    "jobTitle": "Senior IT Infrastructure, Cybersecurity & DevOps Engineer",
+    "url": "https://example.com/",
+    "address": {"@type": "PostalAddress", "addressCountry": "Slovakia"},
+    "knowsAbout": ["Linux", "Windows Server", "Active Directory", "Cybersecurity", "DevOps", "Networking", "Monitoring", "SIEM", "Automation", "Cloud Infrastructure"],
+    "sameAs": ["https://www.linkedin.com/in/your-profile", "https://github.com/your-username"]
+  }
+  </script>
+</head><body class="terminal-console"><header class="site-header" id="top">
+<nav aria-label="Main navigation" class="nav container">
+<a aria-label="Viktor Kopper homepage" class="brand" href="../index.html#top"><span class="brand-mark">VK</span><span class="brand-text">Viktor Kopper</span></a>
+<button aria-expanded="false" aria-label="Open navigation" class="nav-toggle" id="navToggle"><span></span><span></span><span></span></button>
+<div class="nav-panel" id="navPanel">
+<ul class="nav-links" id="navLinks">
+<li><a data-i18n="nav.about" data-nav="about" href="../index.html#about">About</a></li>
+<li><a data-i18n="nav.expertise" data-nav="expertise" href="../index.html#expertise">Expertise</a></li>
+<li><a data-i18n="nav.caseStudies" data-nav="projects" href="../index.html#projects">Case Studies</a></li>
+<li><a data-i18n="nav.labs" data-nav="labs" href="../index.html#labs">Labs</a></li>
+<li><a data-i18n="nav.notes" data-nav="notes" href="../index.html#notes">Notes</a></li>
+<li><a data-i18n="nav.resume" data-nav="resume" href="../resume.html">Resume</a></li>
+<li><a class="nav-cta" data-i18n="nav.contact" data-nav="contact" href="../index.html#contact">Contact</a></li>
+</ul>
+<div aria-label="Site controls" class="nav-controls">
+<div aria-label="Language switcher" class="language-switcher" role="group">
+<button aria-label="Switch to English" class="lang-btn" data-lang="en">EN</button>
+<button aria-label="Prepnúť do slovenčiny" class="lang-btn" data-lang="sk">SK</button>
+</div>
+<div aria-label="Theme switcher" class="theme-switcher" role="group">
+<button aria-label="Use dark theme" class="theme-btn" data-theme-choice="dark">Dark</button>
+<button aria-label="Use light theme" class="theme-btn" data-theme-choice="light">Light</button>
+</div>
+</div>
+</div>
+</nav>
+</header><main><section class="section subpage-hero"><div class="container"><p class="path-label">/case-studies/active-directory-file-server.html</p><div class="" data-lang-block="en"><p class="eyebrow">Case Study</p><h1>Secure Active Directory &amp; File Server Architecture</h1><p class="hero-subtitle">Designed and improved structured access management for file services using groups, OU design, GPOs, NTFS permissions, and least privilege.</p></div><div class="" data-lang-block="sk" hidden=""><p class="eyebrow">Case Study</p><h1>Bezpečná architektúra Active Directory a file servera</h1><p class="hero-subtitle">Návrh a zlepšenie štruktúrovanej správy prístupov k file službám pomocou skupín, OU dizajnu, GPO, NTFS oprávnení a princípu najnižších oprávnení.</p></div><div class="hero-actions"><a class="btn btn-secondary" data-i18n="case.back" href="../index.html#projects">Back to portfolio</a><a class="btn btn-primary" data-i18n="case.contact" href="../index.html#contact">Contact</a></div></div></section><section class="section"><div class="container long-grid"><div class="" data-lang-block="en"><article class="long-card" data-terminal="[DOC] problem.md"><h2>Problem</h2><p>Access to shared folders and internal resources needed to be structured, easier to manage, auditable, and less dependent on direct user permissions.</p></article><article class="long-card" data-terminal="[DOC] approach.md"><h2>Approach</h2><p>Designed a group-based access model with separate read/write permissions, cleaner OU structure, GPO-based configuration, and a documented operational process for access changes.</p></article><article class="long-card" data-terminal="[DOC] sanitized-architecture-design.md"><h2>Sanitized Architecture / Design</h2><div class="flow-diagram"><span>User</span><b>→</b><span>Global Group</span><b>→</b><span>Domain Local Group</span><b>→</b><span>Folder ACL</span></div></article><article class="long-card" data-terminal="[DOC] security-considerations.md"><h2>Security Considerations</h2><ul><li>no direct user permissions</li><li>least privilege</li><li>read/write separation</li><li>clearer audit trail</li><li>reduced permission drift</li><li>documentation for access changes</li></ul></article><article class="long-card" data-terminal="[DOC] tools-used.md"><h2>Tools Used</h2><div class="tags"><span>Active Directory</span><span>GPO</span><span>Windows Server</span><span>NTFS Permissions</span><span>PowerShell</span></div></article><article class="long-card" data-terminal="[DOC] result.md"><h2>Result</h2><p>Cleaner access model, easier troubleshooting, reduced permission chaos, and more predictable file server administration.</p></article><article class="long-card" data-terminal="[DOC] what-this-demonstrates.md"><h2>What This Demonstrates</h2><p>Strong Microsoft infrastructure fundamentals, access control design, security discipline, and operational clarity.</p></article><article class="long-card" data-terminal="[DOC] related-skills.md"><h2>Related Skills</h2><div class="tags"><span>Active Directory</span><span>GPO</span><span>NTFS</span><span>PowerShell</span><span>Access Control</span></div></article><article class="long-card notice-card" data-terminal="[DOC] privacy-note.md"><h2>Privacy Note</h2><p>This case study is sanitized and generalized. It does not include internal addresses, private domains, employer-confidential details, classified information, or exact architecture.</p></article></div><div class="" data-lang-block="sk" hidden=""><article class="long-card" data-terminal="[DOC] probl-m.md"><h2>Problém</h2><p>Prístup k zdieľaným priečinkom a interným zdrojom musel byť štruktúrovaný, jednoduchší na správu, auditovateľný a menej závislý od priamych používateľských oprávnení.</p></article><article class="long-card" data-terminal="[DOC] pr-stup.md"><h2>Prístup</h2><p>Návrh prístupového modelu založeného na skupinách so separovanými čítacími a zápisovými oprávneniami, čistejšou OU štruktúrou, GPO konfiguráciou a dokumentovaným procesom zmien prístupov.</p></article><article class="long-card" data-terminal="[DOC] sanitizovan-architekt-ra-dizajn.md"><h2>Sanitizovaná architektúra / dizajn</h2><div class="flow-diagram"><span>User</span><b>→</b><span>Global Group</span><b>→</b><span>Domain Local Group</span><b>→</b><span>Folder ACL</span></div></article><article class="long-card" data-terminal="[DOC] bezpe-nostn-aspekty.md"><h2>Bezpečnostné aspekty</h2><ul><li>bez priamych používateľských oprávnení</li><li>princíp najnižších oprávnení</li><li>oddelenie čítania a zápisu</li><li>jasnejšia auditná stopa</li><li>menej samovoľného rozchádzania oprávnení</li><li>dokumentácia prístupových zmien</li></ul></article><article class="long-card" data-terminal="[DOC] pou-it-n-stroje.md"><h2>Použité nástroje</h2><div class="tags"><span>Active Directory</span><span>GPO</span><span>Windows Server</span><span>NTFS Permissions</span><span>PowerShell</span></div></article><article class="long-card" data-terminal="[DOC] v-sledok.md"><h2>Výsledok</h2><p>Čistejší prístupový model, jednoduchšie riešenie problémov, menej chaosu v oprávneniach a predvídateľnejšia správa file servera.</p></article><article class="long-card" data-terminal="[DOC] o-to-demon-truje.md"><h2>Čo to demonštruje</h2><p>Silné základy Microsoft infraštruktúry, návrh riadenia prístupov, bezpečnostnú disciplínu a prevádzkovú jasnosť.</p></article><article class="long-card" data-terminal="[DOC] s-visiace-schopnosti.md"><h2>Súvisiace schopnosti</h2><div class="tags"><span>Active Directory</span><span>GPO</span><span>NTFS</span><span>PowerShell</span><span>Access Control</span></div></article><article class="long-card notice-card" data-terminal="[DOC] pozn-mka-k-ochrane-inform-ci.md"><h2>Poznámka k ochrane informácií</h2><p>Táto case study je sanitizovaná a zovšeobecnená. Neobsahuje interné adresy, privátne domény, dôverné detaily zamestnávateľa, utajované informácie ani presnú architektúru.</p></article></div></div></section></main><footer class="site-footer">
+<div class="container privacy-strip">
+<div class="" data-lang-block="en"><strong>Privacy &amp; Sanitization Notice:</strong> All infrastructure examples, diagrams, command snippets, and case studies on this website are sanitized and generalized. No internal IP addresses, private domains, employer-confidential details, classified information, or sensitive architecture details are published.</div><div class="" data-lang-block="sk" hidden=""><strong>Ochrana súkromia a sanitizácia:</strong> Všetky infraštruktúrne príklady, diagramy, command snippets a case studies na tomto webe sú sanitizované a zovšeobecnené. Nie sú publikované interné IP adresy, privátne domény, dôverné detaily zamestnávateľa, utajované informácie ani citlivé architektonické detaily.</div>
+</div>
+<div class="container footer-content">
+<p>© <span id="year"></span> Viktor Kopper. <span data-i18n="footer.text">Built for reliable infrastructure, clean security, and practical engineering.</span></p>
+<a class="footer-top" data-i18n="footer.top" data-scroll-top="" href="#top">Back to top</a>
+</div>
+</footer>
+<button aria-label="Back to top" class="back-to-top" data-scroll-top="" id="backToTop">↑</button>
+<script src="../script.js"></script></body></html>

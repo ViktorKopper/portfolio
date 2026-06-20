@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html class="terminal-ui" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Flat networks are simple until they are not. When users, servers, printers, VPN clients, and service systems all sit in the same communication space, troub" name="description"/>
+<meta content="Viktor Kopper" name="author"/>
+<meta content="index, follow" name="robots"/>
+<meta content="#050807" name="theme-color"/>
+<link href="https://example.com/" rel="canonical"/>
+<link href="../assets/favicon.svg" rel="icon" type="image/svg+xml"/>
+<meta content="Practical VLAN Segmentation for Internal Infrastructure | Viktor Kopper" property="og:title"/>
+<meta content="Flat networks are simple until they are not. When users, servers, printers, VPN clients, and service systems all sit in the same communication space, troub" property="og:description"/>
+<meta content="website" property="og:type"/>
+<meta content="https://example.com/" property="og:url"/>
+<meta content="https://example.com/assets/og-image.png" property="og:image"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Practical VLAN Segmentation for Internal Infrastructure | Viktor Kopper" name="twitter:title"/>
+<meta content="Flat networks are simple until they are not. When users, servers, printers, VPN clients, and service systems all sit in the same communication space, troub" name="twitter:description"/>
+<meta content="https://example.com/assets/og-image.png" name="twitter:image"/>
+<title>Practical VLAN Segmentation for Internal Infrastructure | Viktor Kopper</title>
+<link href="../styles.css" rel="stylesheet"/>
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Viktor Kopper",
+    "jobTitle": "Senior IT Infrastructure, Cybersecurity & DevOps Engineer",
+    "url": "https://example.com/",
+    "address": {"@type": "PostalAddress", "addressCountry": "Slovakia"},
+    "knowsAbout": ["Linux", "Windows Server", "Active Directory", "Cybersecurity", "DevOps", "Networking", "Monitoring", "SIEM", "Automation", "Cloud Infrastructure"],
+    "sameAs": ["https://www.linkedin.com/in/your-profile", "https://github.com/your-username"]
+  }
+  </script>
+</head><body class="terminal-console"><header class="site-header" id="top">
+<nav aria-label="Main navigation" class="nav container">
+<a aria-label="Viktor Kopper homepage" class="brand" href="../index.html#top"><span class="brand-mark">VK</span><span class="brand-text">Viktor Kopper</span></a>
+<button aria-expanded="false" aria-label="Open navigation" class="nav-toggle" id="navToggle"><span></span><span></span><span></span></button>
+<div class="nav-panel" id="navPanel">
+<ul class="nav-links" id="navLinks">
+<li><a data-i18n="nav.about" data-nav="about" href="../index.html#about">About</a></li>
+<li><a data-i18n="nav.expertise" data-nav="expertise" href="../index.html#expertise">Expertise</a></li>
+<li><a data-i18n="nav.caseStudies" data-nav="projects" href="../index.html#projects">Case Studies</a></li>
+<li><a data-i18n="nav.labs" data-nav="labs" href="../index.html#labs">Labs</a></li>
+<li><a data-i18n="nav.notes" data-nav="notes" href="../index.html#notes">Notes</a></li>
+<li><a data-i18n="nav.resume" data-nav="resume" href="../resume.html">Resume</a></li>
+<li><a class="nav-cta" data-i18n="nav.contact" data-nav="contact" href="../index.html#contact">Contact</a></li>
+</ul>
+<div aria-label="Site controls" class="nav-controls">
+<div aria-label="Language switcher" class="language-switcher" role="group">
+<button aria-label="Switch to English" class="lang-btn" data-lang="en">EN</button>
+<button aria-label="Prepnúť do slovenčiny" class="lang-btn" data-lang="sk">SK</button>
+</div>
+<div aria-label="Theme switcher" class="theme-switcher" role="group">
+<button aria-label="Use dark theme" class="theme-btn" data-theme-choice="dark">Dark</button>
+<button aria-label="Use light theme" class="theme-btn" data-theme-choice="light">Light</button>
+</div>
+</div>
+</div>
+</nav>
+</header><main><section class="section subpage-hero"><div class="container"><p class="path-label">/notes/vlan-segmentation.html</p><p class="eyebrow">Engineering Note</p><div class="" data-lang-block="en"><h1>Practical VLAN Segmentation for Internal Infrastructure</h1><p class="hero-subtitle">Practical engineering note · Networking</p><p>Flat networks are simple until they are not. When users, servers, printers, VPN clients, and service systems all sit in the same communication space, troubleshooting looks easy at first, but the security posture is weak. Any compromised endpoint has more places to move, more services to probe, and fewer barriers between ordinary user traffic and sensitive infrastructure. VLAN segmentation is not magic, but it is one of the practical ways to reduce unnecessary exposure.</p><p>A useful segmentation model starts with zones. Users should not be treated the same as servers. Printers should not communicate like administrative workstations. VPN users should have controlled paths, not broad internal reach. Service networks should be restricted to the protocols they actually require. The firewall policy between zones should explain the business purpose of allowed communication, not just contain a list of technical ports.</p><p>The best policies are explicit. Source, destination, service, purpose, owner, and expected lifetime should be clear. If a rule exists forever but nobody can explain it, the rule becomes risk. Segmentation also helps troubleshooting. When communication fails, clear zones and policies narrow the search. Is the issue DNS, routing, firewall policy, service listening state, or authentication? A good network design makes those questions easier to answer.</p><p>A sanitized example: User Zone to Firewall Policy to Server Zone. VPN Zone to Controlled Access to Services. Printer Zone to Restricted Services. No real addresses are needed to explain the design. The point is that each zone has a reason to exist and each path between zones is intentional.</p><p>Common mistakes include overcomplicating the design, creating too many zones without operational ownership, allowing any-any rules because something is urgent, and failing to log or review exceptions. Segmentation should reduce chaos, not create an unmaintainable firewall museum. Start with high-value separations and improve from there.</p><p>Good VLAN segmentation is practical security. It limits lateral movement, clarifies ownership, supports audits, and makes operations more predictable. The right question is not “can everything reach everything?” The right question is “what communication is required, why, and how do we prove it remains controlled?”</p><div class="long-card notice-card" data-terminal="[DOC] sanitization-note.md"><h2>Sanitization note</h2><p>This note uses generalized and sanitized examples only. It does not contain employer-confidential information, internal addresses, private domains, or sensitive architecture details.</p></div></div><div class="" data-lang-block="sk" hidden=""><h1>Praktická VLAN segmentácia internej infraštruktúry</h1><p class="hero-subtitle">Praktická technická poznámka · Sieťová infraštruktúra</p><p>Plochá sieť je jednoduchá iba dovtedy, kým sa niečo nepokazí. Keď sú používatelia, servery, tlačiarne, VPN klienti a servisné systémy v jednom komunikačnom priestore, troubleshooting môže na prvý pohľad vyzerať jednoduchšie, ale bezpečnostná pozícia je slabá. Kompromitovaný endpoint má viac miest, kam sa môže pohybovať, viac služieb na skúšanie a menej bariér medzi bežnou používateľskou prevádzkou a citlivou infraštruktúrou.</p><p>Užitočný segmentačný model začína zónami. Používatelia nemajú byť vnímaní rovnako ako servery. Tlačiarne nemajú komunikovať ako administračné stanice. VPN používatelia majú mať kontrolované cesty, nie široký interný dosah. Servisné siete majú byť obmedzené na protokoly, ktoré reálne potrebujú.</p><p>Najlepšie pravidlá sú explicitné. Zdroj, cieľ, služba, účel, vlastník a očakávaná platnosť majú byť jasné. Ak pravidlo existuje navždy a nikto nevie vysvetliť prečo, stáva sa rizikom. Segmentácia pomáha aj pri troubleshooting procesoch. Pri výpadku komunikácie sa dá rýchlejšie určiť, či ide o DNS, routing, firewall politiku, stav služby alebo autentifikáciu.</p><p>Sanitizovaný príklad: používateľská zóna → firewall politika → serverová zóna. VPN zóna → kontrolovaný prístup → služby. Tlačiarenská zóna → obmedzené služby. Na vysvetlenie dizajnu netreba reálne adresy. Podstatné je, že každá zóna má dôvod existencie a každá cesta medzi zónami je zámerná.</p><p>Časté chyby sú prehnaná komplikovanosť, príliš veľa zón bez vlastníctva, any-any pravidlá kvôli urgentnosti a výnimky bez logovania alebo revízie. Segmentácia má znižovať chaos, nie vytvárať firewall múzeum.</p><p>Dobrá VLAN segmentácia je praktická bezpečnosť. Obmedzuje laterálny pohyb, zlepšuje vlastníctvo, podporuje audit a robí prevádzku predvídateľnejšou. Správna otázka nie je, či všetko dosiahne na všetko. Správna otázka je, aká komunikácia je potrebná, prečo a ako vieme, že zostáva kontrolovaná.</p><div class="long-card notice-card" data-terminal="[DOC] pozn-mka-k-sanitiz-cii.md"><h2>Poznámka k sanitizácii</h2><p>Táto poznámka používa iba zovšeobecnené a sanitizované príklady. Neobsahuje dôverné informácie zamestnávateľa, interné adresy, privátne domény ani citlivé architektonické detaily.</p></div></div><div class="hero-actions"><a class="btn btn-secondary" data-i18n="notes.back" href="../index.html#notes">Back to notes</a><a class="btn btn-primary" data-i18n="case.contact" href="../index.html#contact">Contact</a></div></div></section></main><footer class="site-footer">
+<div class="container privacy-strip">
+<div class="" data-lang-block="en"><strong>Privacy &amp; Sanitization Notice:</strong> All infrastructure examples, diagrams, command snippets, and case studies on this website are sanitized and generalized. No internal IP addresses, private domains, employer-confidential details, classified information, or sensitive architecture details are published.</div><div class="" data-lang-block="sk" hidden=""><strong>Ochrana súkromia a sanitizácia:</strong> Všetky infraštruktúrne príklady, diagramy, command snippets a case studies na tomto webe sú sanitizované a zovšeobecnené. Nie sú publikované interné IP adresy, privátne domény, dôverné detaily zamestnávateľa, utajované informácie ani citlivé architektonické detaily.</div>
+</div>
+<div class="container footer-content">
+<p>© <span id="year"></span> Viktor Kopper. <span data-i18n="footer.text">Built for reliable infrastructure, clean security, and practical engineering.</span></p>
+<a class="footer-top" data-i18n="footer.top" data-scroll-top="" href="#top">Back to top</a>
+</div>
+</footer>
+<button aria-label="Back to top" class="back-to-top" data-scroll-top="" id="backToTop">↑</button>
+<script src="../script.js"></script></body></html>

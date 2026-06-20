@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html class="terminal-ui" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="A reverse proxy is often the cleanest way to publish internal web services without exposing every service directly. It gives one controlled entry point for" name="description"/>
+<meta content="Viktor Kopper" name="author"/>
+<meta content="index, follow" name="robots"/>
+<meta content="#050807" name="theme-color"/>
+<link href="https://example.com/" rel="canonical"/>
+<link href="../assets/favicon.svg" rel="icon" type="image/svg+xml"/>
+<meta content="Reverse Proxy Patterns for Internal Services | Viktor Kopper" property="og:title"/>
+<meta content="A reverse proxy is often the cleanest way to publish internal web services without exposing every service directly. It gives one controlled entry point for" property="og:description"/>
+<meta content="website" property="og:type"/>
+<meta content="https://example.com/" property="og:url"/>
+<meta content="https://example.com/assets/og-image.png" property="og:image"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Reverse Proxy Patterns for Internal Services | Viktor Kopper" name="twitter:title"/>
+<meta content="A reverse proxy is often the cleanest way to publish internal web services without exposing every service directly. It gives one controlled entry point for" name="twitter:description"/>
+<meta content="https://example.com/assets/og-image.png" name="twitter:image"/>
+<title>Reverse Proxy Patterns for Internal Services | Viktor Kopper</title>
+<link href="../styles.css" rel="stylesheet"/>
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Viktor Kopper",
+    "jobTitle": "Senior IT Infrastructure, Cybersecurity & DevOps Engineer",
+    "url": "https://example.com/",
+    "address": {"@type": "PostalAddress", "addressCountry": "Slovakia"},
+    "knowsAbout": ["Linux", "Windows Server", "Active Directory", "Cybersecurity", "DevOps", "Networking", "Monitoring", "SIEM", "Automation", "Cloud Infrastructure"],
+    "sameAs": ["https://www.linkedin.com/in/your-profile", "https://github.com/your-username"]
+  }
+  </script>
+</head><body class="terminal-console"><header class="site-header" id="top">
+<nav aria-label="Main navigation" class="nav container">
+<a aria-label="Viktor Kopper homepage" class="brand" href="../index.html#top"><span class="brand-mark">VK</span><span class="brand-text">Viktor Kopper</span></a>
+<button aria-expanded="false" aria-label="Open navigation" class="nav-toggle" id="navToggle"><span></span><span></span><span></span></button>
+<div class="nav-panel" id="navPanel">
+<ul class="nav-links" id="navLinks">
+<li><a data-i18n="nav.about" data-nav="about" href="../index.html#about">About</a></li>
+<li><a data-i18n="nav.expertise" data-nav="expertise" href="../index.html#expertise">Expertise</a></li>
+<li><a data-i18n="nav.caseStudies" data-nav="projects" href="../index.html#projects">Case Studies</a></li>
+<li><a data-i18n="nav.labs" data-nav="labs" href="../index.html#labs">Labs</a></li>
+<li><a data-i18n="nav.notes" data-nav="notes" href="../index.html#notes">Notes</a></li>
+<li><a data-i18n="nav.resume" data-nav="resume" href="../resume.html">Resume</a></li>
+<li><a class="nav-cta" data-i18n="nav.contact" data-nav="contact" href="../index.html#contact">Contact</a></li>
+</ul>
+<div aria-label="Site controls" class="nav-controls">
+<div aria-label="Language switcher" class="language-switcher" role="group">
+<button aria-label="Switch to English" class="lang-btn" data-lang="en">EN</button>
+<button aria-label="Prepnúť do slovenčiny" class="lang-btn" data-lang="sk">SK</button>
+</div>
+<div aria-label="Theme switcher" class="theme-switcher" role="group">
+<button aria-label="Use dark theme" class="theme-btn" data-theme-choice="dark">Dark</button>
+<button aria-label="Use light theme" class="theme-btn" data-theme-choice="light">Light</button>
+</div>
+</div>
+</div>
+</nav>
+</header><main><section class="section subpage-hero"><div class="container"><p class="path-label">/notes/reverse-proxy-patterns.html</p><p class="eyebrow">Engineering Note</p><div class="" data-lang-block="en"><h1>Reverse Proxy Patterns for Internal Services</h1><p class="hero-subtitle">Practical engineering note · Service Publishing</p><p>A reverse proxy is often the cleanest way to publish internal web services without exposing every service directly. It gives one controlled entry point for routing, TLS, headers, logging, and access decisions. The proxy does not solve every security problem, but it creates a place where service publishing can be managed consistently instead of scattered across many individual applications.</p><p>The basic pattern is straightforward: users reach the reverse proxy, the proxy terminates or handles TLS, routes the request to an upstream service, and monitoring watches both the proxy and the service. This gives operations a predictable path to troubleshoot. If a service is unavailable, the question becomes whether DNS, TLS, proxy routing, upstream availability, or the application itself is failing.</p><p>TLS and headers should be treated as part of service hygiene. Certificates need renewal, redirects should be clear, and proxy headers should be intentional. Security headers can reduce browser-side risk, but they must be tested because they can also break applications. Reverse proxy configuration should be validated before reload, and changes should be small enough to roll back.</p><p>A sanitized example: Internet or Users to Reverse Proxy to Internal Services to Monitoring. No internal domains or addresses are needed. The design principle is controlled routing and maintainable exposure. It is also useful for internal services, where a consistent URL structure and TLS handling make operations cleaner.</p><p>Common mistakes include exposing backend services directly after adding a proxy, forgetting logging, mixing unrelated services in messy configs, ignoring certificate expiry, and applying copy-pasted headers without testing. Another mistake is treating the proxy as a security boundary while leaving upstream services wide open.</p><p>A good reverse proxy pattern improves maintainability. It centralizes routing logic, supports monitoring, simplifies certificates, and reduces uncontrolled service exposure. In infrastructure work, service publishing should be boring, documented, and reversible.</p><div class="long-card notice-card" data-terminal="[DOC] sanitization-note.md"><h2>Sanitization note</h2><p>This note uses generalized and sanitized examples only. It does not contain employer-confidential information, internal addresses, private domains, or sensitive architecture details.</p></div></div><div class="" data-lang-block="sk" hidden=""><h1>Reverse proxy vzory pre interné služby</h1><p class="hero-subtitle">Praktická technická poznámka · Publikovanie služieb</p><p>Reverse proxy je často najčistejší spôsob, ako publikovať interné webové služby bez priameho vystavenia každej služby. Poskytuje jeden kontrolovaný vstupný bod pre routing, TLS, hlavičky, logovanie a prístupové rozhodnutia. Nevyrieši všetky bezpečnostné problémy, ale vytvorí miesto, kde sa publikovanie služieb dá spravovať konzistentne.</p><p>Základný vzor je jednoduchý: používateľ ide na reverse proxy, proxy rieši TLS, nasmeruje požiadavku na upstream službu a monitoring sleduje proxy aj službu. Prevádzka tak má predvídateľnú cestu na troubleshooting. Pri výpadku sa dá riešiť, či zlyháva DNS, TLS, routovanie, upstream alebo aplikácia.</p><p>TLS a hlavičky sú súčasť hygieny služby. Certifikáty treba obnovovať, redirecty majú byť jasné a proxy headers zámerné. Bezpečnostné hlavičky môžu znížiť riziko na strane prehliadača, ale treba ich testovať, pretože vedia rozbiť aplikáciu. Konfigurácia proxy sa má validovať pred reloadom.</p><p>Sanitizovaný príklad: Internet alebo používatelia → reverse proxy → interné služby → monitoring. Netreba reálne domény ani adresy. Princíp je kontrolované routovanie a udržiavateľná expozícia služieb.</p><p>Časté chyby sú priame vystavenie backend služieb aj po zavedení proxy, zabudnuté logovanie, chaotické configy, ignorovanie expirácie certifikátov a kopírovanie hlavičiek bez testovania. Ďalšia chyba je brať proxy ako jedinú bezpečnostnú hranicu a nechať upstream služby otvorené.</p><p>Dobrý reverse proxy vzor zlepšuje udržiavateľnosť. Centralizuje routing, podporuje monitoring, zjednodušuje certifikáty a znižuje nekontrolované vystavenie služieb. Publikovanie služieb má byť nudné, dokumentované a vratné.</p><div class="long-card notice-card" data-terminal="[DOC] pozn-mka-k-sanitiz-cii.md"><h2>Poznámka k sanitizácii</h2><p>Táto poznámka používa iba zovšeobecnené a sanitizované príklady. Neobsahuje dôverné informácie zamestnávateľa, interné adresy, privátne domény ani citlivé architektonické detaily.</p></div></div><div class="hero-actions"><a class="btn btn-secondary" data-i18n="notes.back" href="../index.html#notes">Back to notes</a><a class="btn btn-primary" data-i18n="case.contact" href="../index.html#contact">Contact</a></div></div></section></main><footer class="site-footer">
+<div class="container privacy-strip">
+<div class="" data-lang-block="en"><strong>Privacy &amp; Sanitization Notice:</strong> All infrastructure examples, diagrams, command snippets, and case studies on this website are sanitized and generalized. No internal IP addresses, private domains, employer-confidential details, classified information, or sensitive architecture details are published.</div><div class="" data-lang-block="sk" hidden=""><strong>Ochrana súkromia a sanitizácia:</strong> Všetky infraštruktúrne príklady, diagramy, command snippets a case studies na tomto webe sú sanitizované a zovšeobecnené. Nie sú publikované interné IP adresy, privátne domény, dôverné detaily zamestnávateľa, utajované informácie ani citlivé architektonické detaily.</div>
+</div>
+<div class="container footer-content">
+<p>© <span id="year"></span> Viktor Kopper. <span data-i18n="footer.text">Built for reliable infrastructure, clean security, and practical engineering.</span></p>
+<a class="footer-top" data-i18n="footer.top" data-scroll-top="" href="#top">Back to top</a>
+</div>
+</footer>
+<button aria-label="Back to top" class="back-to-top" data-scroll-top="" id="backToTop">↑</button>
+<script src="../script.js"></script></body></html>
