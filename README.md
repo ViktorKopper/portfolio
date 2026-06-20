@@ -108,9 +108,9 @@ http://localhost:8080
 Search and replace these placeholders in HTML files:
 
 ```text
-your.email@example.com
-https://www.linkedin.com/in/your-profile
-https://github.com/your-username
+viktorkopper111@gmail.com
+https://www.linkedin.com/in/viktor-kopper-b9b013277/
+https://github.com/ViktorKopper
 assets/Viktor-Kopper-CV.pdf
 ```
 
